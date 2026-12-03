@@ -1,6 +1,6 @@
 contextlib2==21.6.0
 Mako==1.2.2
-MarkupSafe==2.0.1
+MarkupSafe==3.0.4
 schema==0.7.4
 black==22.1.0
 mypy>=0.910
