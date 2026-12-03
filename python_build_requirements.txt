@@ -1,5 +1,5 @@
 contextlib2==21.6.0
-Mako==1.2.2
+Mako==1.4.3
 MarkupSafe==2.0.1
 schema==0.7.4
 black==22.1.0
