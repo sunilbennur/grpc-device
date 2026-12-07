@@ -118,7 +118,7 @@ jobs:
         ThirdPartyNotices.txt
 
     - name: Upload Server Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       if: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/releases') }}
       with:
         name: ni-grpc-device-server-ni-linux-rt-x64
@@ -142,7 +142,7 @@ jobs:
         ThirdPartyNotices.txt
 
     - name: Upload Tests Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       if: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/releases') }}
       with:
         name: ni-grpc-device-tests-ni-linux-rt-x64
