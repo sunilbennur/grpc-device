@@ -6,7 +6,10 @@ on:
       - 'releases/**'
   workflow_call:
   workflow_dispatch:
-
+  
+permissions:
+  contents: write
+  
 jobs:
   validate_imported_protos:
     uses: ./.github/workflows/validate_imported_protos.yml
