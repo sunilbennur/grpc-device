@@ -30,7 +30,7 @@ jobs:
 
 
     - name: Install poetry for validate_examples.py
-      uses: abatilo/actions-poetry@v5
+      uses: abatilo/actions-poetry@v4
       with:
         poetry-version: 1.8.2
 
